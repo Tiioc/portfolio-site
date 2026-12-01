@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Tyler Bunn</title>
+<meta name="description" content="Tyler Bunn, Project Management student at Boise State, looking for operations, coordinator and front office roles in Seattle. Available now.">
+<meta name="author" content="Tyler Bunn">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tyler Bunn">
+<meta property="og:description" content="Tyler Bunn, Project Management student at Boise State, looking for operations, coordinator and front office roles in Seattle. Available now.">
+<meta property="og:url" content="https://tylerbunn.netlify.app/about/">
+<meta property="og:image" content="https://tylerbunn.netlify.app/og/general.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F172A">
+<link rel="canonical" href="https://tylerbunn.netlify.app/about/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F172A'/%3E%3Crect x='1' y='1' width='30' height='30' rx='7' fill='none' stroke='%2322D3EE' stroke-width='2'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' fill='%2322D3EE' text-anchor='middle'%3ETB%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#0F172A;--card:rgba(30,41,59,.74);--line:#334155;--text:#F1F5F9;--muted:#A5B4C8;--accent:#22D3EE;--violet:#A5B4FC;--green:#34D399;--amber:#FCD34D}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;min-height:100vh;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;
+background:radial-gradient(ellipse at 50% 0%,#16335a 0%,rgba(15,23,42,0) 55%),radial-gradient(ellipse at 85% 100%,#12304a 0%,rgba(15,23,42,0) 50%),var(--bg);background-attachment:fixed}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1;width:100%;max-width:640px;margin:0 auto;padding:36px 16px 8px}
+a{-webkit-tap-highlight-color:transparent;color:inherit}
+header{text-align:center;margin-bottom:30px}
+.avatar{width:104px;height:104px;border-radius:50%;border:3px solid var(--accent);display:block;margin:0 auto 14px;box-shadow:0 0 28px rgba(34,211,238,.45);object-fit:cover}
+h1{margin:0 0 6px;font-size:1.9rem;letter-spacing:-.01em}
+.tag{margin:0 auto 6px;max-width:560px;font-size:1.05rem;line-height:1.45}
+.by{margin:0 0 14px;color:var(--muted);font-size:.88rem}
+.status{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:4px 12px;border-radius:999px;border:1px solid rgba(52,211,153,.45);color:#8ff0c6;font-size:.8rem;font-weight:600;background:rgba(52,211,153,.08)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px;margin:0 auto}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:600;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:transform .15s,border-color .15s,box-shadow .15s}
+.btn.x{background:#F1F5F9;color:#0F172A;border-color:#F1F5F9}
+h2{margin:0 0 10px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;padding-left:4px}
+section{margin-bottom:30px;scroll-margin-top:72px}
+.note{margin:2px 0 0;padding-left:4px;color:var(--muted);font-size:.8rem}
+.tool{display:flex;align-items:center;gap:14px;padding:16px;margin-bottom:12px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--text);text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:transform .15s,border-color .15s,box-shadow .15s}
+.tool .ico{width:56px;height:56px;border-radius:13px;flex:none;display:grid;place-items:center}
+.ico.teal{background:linear-gradient(135deg,#0e7490,#22d3ee);color:#04101a}
+.ico.violet{background:linear-gradient(135deg,#4338ca,#818cf8);color:#fff}
+.tool b{display:block;font-size:1.06rem;margin-bottom:3px}
+.tool small{display:block;color:var(--muted);font-size:.88rem;line-height:1.4}
+.pill{display:inline-block;margin-top:8px;font-size:.76rem;font-weight:600;color:var(--accent);border:1px solid rgba(34,211,238,.4);border-radius:999px;padding:2px 9px}
+.pill.g{color:#8ff0c6;border-color:rgba(52,211,153,.45)}
+.tool img.ico{object-fit:cover}
+.ext{color:var(--muted);font-weight:500;font-size:.9rem}
+.pill.v{color:var(--violet);border-color:rgba(165,180,252,.45)}
+.tool .go{flex:none;margin-left:auto;color:var(--accent)}
+.tool.feat{border-color:var(--accent);box-shadow:0 0 22px rgba(34,211,238,.22)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ic{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:14px 6px 11px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.82rem;font-weight:600;text-align:center;transition:transform .15s,border-color .15s,box-shadow .15s}
+.ic img{width:28px;height:28px;border-radius:7px}
+.ic em{font-style:normal;font-size:.66rem;font-weight:600;color:var(--amber);border:1px solid rgba(252,211,77,.4);border-radius:999px;padding:0 7px;margin-top:-2px}
+.ic span{color:var(--muted);font-weight:500;font-size:.72rem}
+.tool:hover,.tool:focus-visible,.btn:hover,.btn:focus-visible,.ic:hover,.ic:focus-visible,.menu a:hover,.menu a:focus-visible{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 0 18px rgba(34,211,238,.3)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.skills li{font-size:.86rem;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.card{padding:4px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.jobs{list-style:none;margin:0;padding:0}
+.jobs li{padding:14px 0;border-top:1px solid var(--line)}
+.jobs li:first-child{border-top:0}
+.jobs strong{display:block;font-size:1rem}
+.jobs .when{display:block;color:var(--accent);font-size:.78rem;font-weight:600;margin:2px 0 4px}
+.jobs span:last-child{color:var(--muted);font-size:.9rem}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:10px;list-style:none;margin:0;padding:0}
+.steps li{padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.steps .n{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;margin-bottom:8px;color:var(--accent);border:1px solid rgba(34,211,238,.4);background:rgba(34,211,238,.08)}
+.steps strong{display:block;font-size:.95rem}
+.steps span{color:var(--muted);font-size:.84rem}
+.lead{margin:0 0 12px;padding-left:4px;color:var(--text)}
+footer{text-align:center;margin-top:10px;color:var(--muted);font-size:.78rem}
+footer a{color:var(--muted)}
+@media (min-width:600px){.steps{grid-template-columns:repeat(4,1fr)}h1{font-size:2.2rem}}
+@media (max-width:380px){.row{grid-template-columns:1fr}}
+.menu{display:flex;justify-content:center;gap:8px;margin:0 auto 34px}
+.menu a{min-height:40px;display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);text-decoration:none;font-size:.88rem;font-weight:600;color:var(--muted);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:transform .15s,border-color .15s,box-shadow .15s,color .15s}
+.menu a[aria-current="page"]{color:var(--text);border-color:var(--accent)}
+.status.sm{margin:0 0 12px 4px;font-size:.76rem}
+.bio{padding:16px 18px;margin:0 0 12px}
+.bio p{margin:0 0 10px}.bio p:last-child{margin:0}
+.back{display:inline-block;margin-top:6px;color:var(--muted);font-size:.86rem}
+/* Shared top menu + footer: same on tylerbunn.netlify.app and tedock.netlify.app */
+.topbar{position:sticky;top:0;z-index:20;width:100%;background:rgba(15,23,42,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #334155;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.tb-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px}
+.tb-brand{display:inline-flex;align-items:center;gap:10px;color:#F1F5F9;text-decoration:none;font-weight:700;font-size:.95rem;min-height:44px}
+.tb-mark{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:2px solid #22D3EE;color:#22D3EE;font-size:.85rem;font-weight:800;letter-spacing:.02em;box-shadow:0 0 12px rgba(34,211,238,.35)}
+.tb-links{display:flex;gap:4px}
+.tb-links a{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border-radius:999px;border:1px solid transparent;color:#A5B4C8;text-decoration:none;font-size:.88rem;font-weight:600;transition:color .15s,border-color .15s,background .15s}
+.tb-links a:hover,.tb-links a:focus-visible{color:#F1F5F9;border-color:#334155;background:rgba(30,41,59,.74)}
+.tb-links a[aria-current="page"]{color:#F1F5F9;border-color:#22D3EE;background:rgba(30,41,59,.74)}
+.topbar a:focus-visible,.sitefoot a:focus-visible{outline:2px solid #22D3EE;outline-offset:2px}
+.sitefoot{position:relative;z-index:1;text-align:center;padding:26px 16px 34px;color:#A5B4C8;font-size:.82rem;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-top:0}
+.sitefoot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 6px;margin-bottom:6px}
+.sitefoot a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;color:#A5B4C8;text-decoration:none;font-weight:600}
+.sitefoot a:hover{color:#22D3EE}
+.sitefoot p{margin:0;font-size:.76rem;opacity:.85}
+@media (max-width:520px){.tb-name{display:none}.tb-in{padding:6px 10px}.tb-links a{padding:6px 10px;font-size:.84rem}}
+@media (max-width:350px){.tb-links a{padding:6px 7px}}
+</style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="70134c2c-dd91-4f9e-88f0-2525572bd3b7"></script>
+</head>
+<body class="t-home">
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav class="topbar" aria-label="Site"><div class="tb-in"><a class="tb-brand" href="/" data-umami-event="nav-home"><span class="tb-mark" aria-hidden="true">T</span><span class="tb-name">Tyler</span></a><span class="tb-links"><a href="/#work" data-umami-event="nav-work">Work</a><a href="/about/" aria-current="page" data-umami-event="nav-about">About</a><a href="https://tedock.netlify.app/?ref=portfolio-nav" data-umami-event="nav-tools" aria-label="Tools (opens my tedock site)">Tools ↗</a><a href="/#contact" data-umami-event="nav-contact">Contact</a></span></div></nav>
+<main>
+<header>
+<img class="avatar" src="../me.jpg" width="104" height="104" alt="Tyler Bunn">
+<h1>About me</h1>
+<p class="by">Project Management student at Boise State · Mukilteo, WA (Seattle area)</p>
+</header>
+
+<section aria-labelledby="h-bio">
+<h2 id="h-bio">Background</h2>
+<div class="card bio">
+<p>I started at a club front desk and became a Membership Advisor. Every day I handled email routing, billing fixes and refunds.</p>
+<p>Those jobs showed me where work falls through the cracks. My projects come straight from those problems. I'm now studying Project Management at Boise State.</p>
+</div>
+</section>
+
+<section aria-labelledby="h-side">
+<h2 id="h-side">Side business</h2>
+<div class="card bio">
+<p><b>tedock</b> is a small side business I started in November 2026. It sells two data tools on the Apify marketplace: one turns documents into clean Markdown, the other turns audio and video into text.</p>
+<p>I plan the work, set the pricing and the quality rules, and direct AI agents that build, test and market the tools. It's brand new, and it's where I practice project planning, pricing and managing AI-run work. <a href="https://tedock.netlify.app/?ref=portfolio-about" data-umami-event="click-tedock-about">See tedock ↗</a></p>
+</div>
+</section>
+
+<section id="experience" aria-labelledby="h-exp">
+<h2 id="h-exp">Experience and school</h2>
+<div class="card"><ul class="jobs">
+<li><strong>Outback Steakhouse</strong><span class="when">Dec 2025 – Jun 2026 · Santa Clarita, CA</span><span>Busser, promoted to food runner.</span></li>
+<li><strong>The Paseo Club</strong><span class="when">Dec 2024 – Oct 2025 · Santa Clarita, CA</span><span>Front Desk, then Membership Advisor. Email routing, billing fixes and refunds in HubSpot.</span></li>
+<li><strong>Cooksey's Lifeguard &amp; Swim Academy</strong><span class="when">Mar 2023 – Mar 2024 · Santa Clarita, CA</span><span>Lifeguard and swim instructor. Often the only staff member on duty.</span></li>
+<li><strong>Boise State University</strong><span class="when">Expected Spring 2028</span><span>B.S. in Project Management.</span></li>
+</ul></div>
+</section>
+
+<section aria-labelledby="h-how">
+<h2 id="h-how">How I work</h2>
+<p class="lead">I learn how things work before I suggest changes.</p>
+<ol class="steps">
+<li><span class="n"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g></svg></span><strong>Spot it</strong><span>A real problem from work</span></li>
+<li><span class="n"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></g></svg></span><strong>Write the rules</strong><span>What counts as a mistake</span></li>
+<li><span class="n"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span><strong>Build it</strong><span>I spec, AI builds, I verify</span></li>
+<li><span class="n"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></svg></span><strong>Test it</strong><span>On new cases, then fix</span></li>
+</ol>
+</section>
+
+<section id="contact" aria-labelledby="h-contact">
+<h2 id="h-contact">Contact</h2>
+<p class="lead">Open to operations, coordinator and front office roles in Seattle.</p>
+<p class="status sm"><i aria-hidden="true"></i>Available now</p>
+<div class="row" style="max-width:none">
+<a class="btn x" href="mailto:itstylerbunn@gmail.com" data-umami-event="click-email"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></svg>Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/tdbunn/" data-umami-event="click-linkedin-portfolio" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+</div>
+<a class="back" href="../">← Back to my work</a>
+</section>
+</main>
+<footer class="sitefoot"><nav aria-label="More links"><a href="/#work" data-umami-event="foot-work">Work</a><a href="/about/" data-umami-event="foot-about">About</a><a href="https://tedock.netlify.app/?ref=portfolio-footer" data-umami-event="foot-tools">Tools ↗</a><a href="https://www.linkedin.com/in/tdbunn/" rel="noopener me" data-umami-event="foot-linkedin">LinkedIn</a><a href="https://github.com/Tiioc" rel="noopener me" data-umami-event="foot-github">GitHub</a><a href="https://x.com/tedock_tools" rel="noopener me" data-umami-event="foot-x">X</a></nav><p>Tyler · Seattle area</p></footer>
+<script src="../sky.js"></script>
+</body>
+</html>

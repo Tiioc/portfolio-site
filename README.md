@@ -7,7 +7,6 @@ Plain HTML and CSS, no framework, so it loads fast and is easy to keep up. Every
 ## Projects on the site
 - **Inbox Owner:** an email triage demo that sorts a shared inbox into a queue, with written rules (SOP) for each case.
 - **Member Billing:** a Google Sheets + Apps Script tracker that flags late and missing member payments. Includes a test script and answer key.
-- **Order to Cash:** the earlier version of the billing work, kept as a record.
 - **This site:** how the site itself was planned, built and put online.
 - **tedock:** my current work, small cloud data tools on the Apify Store ([tedock.netlify.app](https://tedock.netlify.app)).
 
