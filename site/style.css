@@ -426,6 +426,7 @@ body { --accent: var(--cyan); --accent-t: var(--cyan-t); --accent-d: #0ea5c9; }
 body.t-inbox { --accent: var(--green); --accent-t: var(--green-t); --accent-d: #12a373; }
 body.t-billing { --accent: var(--indigo); --accent-t: var(--indigo-t); --accent-d: #5a67e8; }
 body.t-site { --accent: var(--amber); --accent-t: var(--amber-t); --accent-d: #d98a0a; }
+body.t-o2c { --accent: var(--indigo); --accent-t: var(--indigo-t); --accent-d: #5a67e8; }
 .num { background: var(--accent); box-shadow: 0 0 16px -4px var(--accent); }
 nav.site .brand::before { background: var(--accent); box-shadow: 0 0 10px var(--accent); }
 nav.site .nav-links a:hover, nav.site .nav-links a[aria-current="page"] { color: var(--accent-t); border-bottom-color: var(--accent); }
@@ -454,6 +455,7 @@ body.t-site { background:
     radial-gradient(ellipse 70% 40% at 50% -15%, rgba(245, 165, 36, 0.16), transparent 60%),
     linear-gradient(180deg, #14100a 0%, var(--bg) 40%); background-attachment: fixed; }
 body.t-site::after { background-image: linear-gradient(rgba(252, 210, 122, 0.08) 1px, transparent 1px); background-size: 100% 30px; }
+body.t-o2c::after { background-image: none; }
 
 /* ---------- Banner graphic on each project page ---------- */
 .page-head { position: relative; }
@@ -612,3 +614,109 @@ h2 { font-size: 1.2rem; }
 }
 button.plain.go { color: var(--ink); font-weight: 650; border-color: transparent; background: linear-gradient(100deg, var(--accent-t), var(--accent)); }
 button.plain.go:hover { filter: brightness(1.06); }
+
+/* ---------- Projects, simplified (2026-11-28) ---------- */
+.pgrid { display: grid; gap: 0.9rem; margin-top: 1rem; }
+.pcard { display: flex; flex-direction: column; gap: 0.5rem; padding: 1.2rem 1.25rem; border: 1px solid var(--line-2); border-radius: var(--radius-sm); text-decoration: none; color: var(--fg); position: relative; overflow: hidden; transition: border-color 0.2s ease, background 0.2s ease; }
+.pcard::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 2px; background: var(--tone); opacity: 0.8; }
+.pcard:hover { border-color: var(--tone); background: var(--tone-bg); }
+.pcard h3 { font-size: 1.2rem; margin: 0; display: flex; align-items: center; gap: 0.5rem; }
+.pcard h3 .icon { width: 18px; height: 18px; color: var(--tone-t); transition: transform 0.2s ease; }
+.pcard:hover h3 .icon { transform: translateX(4px); }
+.pcard p { color: var(--muted); margin: 0; font-size: 0.95rem; flex: 1; }
+.pcard .read { flex-direction: row; align-items: baseline; gap: 0.6rem; margin-top: 0.3rem; padding-top: 0.7rem; border-top: 1px solid var(--line); }
+.pcard .read b { font-size: 1.3rem; }
+#projects .chart-note.made { border-top: 0; padding-top: 0; margin-top: 0.7rem !important; }
+.more, .skills { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.4rem; margin-top: 1.4rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
+.more-label { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan-t); min-width: 3.6rem; }
+.more a { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--fg); text-decoration: none; font-weight: 600; font-size: 0.98rem; min-height: 32px; }
+.more a em { font-style: normal; font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--amber-t); border: 1px solid rgba(245, 165, 36, 0.35); border-radius: 4px; padding: 0.05rem 0.35rem; font-weight: 500; }
+.more a .icon { width: 15px; height: 15px; color: var(--muted); transition: transform 0.2s ease, color 0.2s ease; }
+.more a:hover { color: var(--cyan-t); }
+.more a:hover .icon { color: var(--cyan-t); transform: translateX(2px); }
+.skills ul { display: flex; flex-wrap: wrap; gap: 0.45rem; list-style: none; margin: 0; padding: 0; flex: 1; }
+.skills li { font-size: 0.85rem; color: var(--fg); padding: 0.2rem 0.65rem; border: 1px solid var(--line-2); border-radius: 999px; }
+@media (min-width: 640px) {
+  .pgrid { grid-template-columns: 1fr 1fr; }
+  .pcard .read { flex-direction: row; align-items: baseline; }
+}
+@media (max-width: 639px) {
+  .skills { align-items: flex-start; flex-direction: column; }
+}
+.skills { align-items: flex-start; }
+.skills .more-label, .more .more-label { line-height: 32px; }
+@media (max-width: 639px) {
+  .more { flex-direction: column; align-items: flex-start; gap: 0.2rem; }
+  .skills ul { gap: 0.4rem; }
+}
+
+/* ============ Matches tedock.netlify.app (2026-11-28) ============
+   Same slate-navy ground, glassy cards, cyan glow and moving starfield
+   (sky.js) as the tedock link page, so both feel like one website. */
+:root {
+  --bg: #0F172A; --bg-2: #0F172A;
+  --surface: rgba(30, 41, 59, 0.74); --surface-2: #1E293B;
+  --line: #334155; --line-2: #475569;
+  --fg: #F1F5F9; --muted: #A5B4C8;
+  --radius: 16px; --radius-sm: 14px;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+pre, code, kbd, samp, .code, .code * { font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+html { background: var(--bg); }
+body, body.t-inbox, body.t-billing, body.t-site, body.t-o2c, body.t-home {
+  background:
+    radial-gradient(ellipse at 50% 0%, #16335a 0%, rgba(15,23,42,0) 55%),
+    radial-gradient(ellipse at 85% 100%, #12304a 0%, rgba(15,23,42,0) 50%),
+    var(--bg);
+  background-attachment: fixed; font-family: var(--sans);
+}
+body::before, body::after { display: none !important; }
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+.page { z-index: 1; }
+nav.site { background: rgba(15, 23, 42, 0.78); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-bottom-color: var(--line); }
+.chart, .peek, ol.how li, details, a.next, .result, .mini, .email-card, .found li, .tabs, .mini-card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+a.next, .btn { transition: transform .15s, border-color .15s, box-shadow .15s; }
+a.next:hover, .btn:hover { transform: translateY(-2px); }
+.btn { border-radius: 14px; background: var(--surface); border-color: var(--line); }
+.btn.primary { background: #F1F5F9; color: #0F172A; border-color: #F1F5F9; box-shadow: none; }
+.btn.primary:hover { color: #0F172A; box-shadow: 0 0 18px rgba(34, 211, 238, 0.3); }
+footer { border-top-color: var(--line); }
+nav.site .brand { white-space: nowrap; }
+@media (max-width: 420px) { nav.site .brand { font-size: 0.8rem; letter-spacing: 0.06em; } .nav-links { gap: 0.7rem; font-size: 0.66rem; } }
+/* Review fixes: full-width nav bar, no leftover corner ticks, bigger tap targets */
+nav.site { background: rgba(15, 23, 42, 0.8); box-shadow: 0 0 0 100vmax rgba(15, 23, 42, 0.8), 0 1px 0 100vmax var(--line); }
+.project-card::before, .project-card::after, .chart::before, .chart::after { display: none; }
+nav.site a { padding-top: 10px; padding-bottom: 10px; }
+footer a { display: inline-block; padding: 8px 0; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.tabs button[aria-selected="true"] { background: #F1F5F9; color: #0F172A; box-shadow: none; }
+
+/* ---------- Shared site bar + footer ---------- */
+/* Shared top menu + footer: same on tylerbunn.netlify.app and tedock.netlify.app */
+.topbar{position:sticky;top:0;z-index:20;width:100%;background:rgba(15,23,42,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #334155;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.tb-in{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px}
+.tb-brand{display:inline-flex;align-items:center;gap:10px;color:#F1F5F9;text-decoration:none;font-weight:700;font-size:.95rem;min-height:44px}
+.tb-mark{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:2px solid #22D3EE;color:#22D3EE;font-size:.85rem;font-weight:800;letter-spacing:.02em;box-shadow:0 0 12px rgba(34,211,238,.35)}
+.tb-links{display:flex;gap:4px}
+.tb-links a{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border-radius:999px;border:1px solid transparent;color:#A5B4C8;text-decoration:none;font-size:.88rem;font-weight:600;transition:color .15s,border-color .15s,background .15s}
+.tb-links a:hover,.tb-links a:focus-visible{color:#F1F5F9;border-color:#334155;background:rgba(30,41,59,.74)}
+.tb-links a[aria-current="page"]{color:#F1F5F9;border-color:#22D3EE;background:rgba(30,41,59,.74)}
+.topbar a:focus-visible,.sitefoot a:focus-visible{outline:2px solid #22D3EE;outline-offset:2px}
+.sitefoot{position:relative;z-index:1;text-align:center;padding:26px 16px 34px;color:#A5B4C8;font-size:.82rem;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-top:0}
+.sitefoot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 6px;margin-bottom:6px}
+.sitefoot a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;color:#A5B4C8;text-decoration:none;font-weight:600}
+.sitefoot a:hover{color:#22D3EE}
+.sitefoot p{margin:0;font-size:.76rem;opacity:.85}
+@media (max-width:520px){.tb-name{display:none}.tb-in{padding:6px 10px}.tb-links a{padding:6px 10px;font-size:.84rem}}
+@media (max-width:350px){.tb-links a{padding:6px 7px}}
+
+nav.site{display:none}
+.page > footer{display:none}
+.page { padding-top: 1.6rem; }
+.pill { font-size: 0.75rem !important; }
+.project-cta { margin: 2.4rem 0 0; padding: 1.1rem 1.2rem; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.8rem; }
+.project-cta p { margin: 0; }
+.project-cta .actions { margin: 0; }
