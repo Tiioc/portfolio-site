@@ -426,7 +426,6 @@ body { --accent: var(--cyan); --accent-t: var(--cyan-t); --accent-d: #0ea5c9; }
 body.t-inbox { --accent: var(--green); --accent-t: var(--green-t); --accent-d: #12a373; }
 body.t-billing { --accent: var(--indigo); --accent-t: var(--indigo-t); --accent-d: #5a67e8; }
 body.t-site { --accent: var(--amber); --accent-t: var(--amber-t); --accent-d: #d98a0a; }
-body.t-o2c { --accent: var(--indigo); --accent-t: var(--indigo-t); --accent-d: #5a67e8; }
 .num { background: var(--accent); box-shadow: 0 0 16px -4px var(--accent); }
 nav.site .brand::before { background: var(--accent); box-shadow: 0 0 10px var(--accent); }
 nav.site .nav-links a:hover, nav.site .nav-links a[aria-current="page"] { color: var(--accent-t); border-bottom-color: var(--accent); }
@@ -455,7 +454,6 @@ body.t-site { background:
     radial-gradient(ellipse 70% 40% at 50% -15%, rgba(245, 165, 36, 0.16), transparent 60%),
     linear-gradient(180deg, #14100a 0%, var(--bg) 40%); background-attachment: fixed; }
 body.t-site::after { background-image: linear-gradient(rgba(252, 210, 122, 0.08) 1px, transparent 1px); background-size: 100% 30px; }
-body.t-o2c::after { background-image: none; }
 
 /* ---------- Banner graphic on each project page ---------- */
 .page-head { position: relative; }
@@ -664,7 +662,6 @@ button.plain.go:hover { filter: brightness(1.06); }
 }
 pre, code, kbd, samp, .code, .code * { font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
 html { background: var(--bg); }
-body, body.t-inbox, body.t-billing, body.t-site, body.t-o2c, body.t-home {
   background:
     radial-gradient(ellipse at 50% 0%, #16335a 0%, rgba(15,23,42,0) 55%),
     radial-gradient(ellipse at 85% 100%, #12304a 0%, rgba(15,23,42,0) 50%),
