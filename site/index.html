@@ -51,6 +51,7 @@ section{margin-bottom:30px;scroll-margin-top:72px}
 .tool img.ico{object-fit:cover}
 .ext{color:var(--muted);font-weight:500;font-size:.9rem}
 .pill.v{color:var(--violet);border-color:rgba(165,180,252,.45)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}.pills .pill{margin-top:8px}.tool .since{display:block;margin-top:6px;font-size:.76rem;color:var(--muted)}
 .tool .go{flex:none;margin-left:auto;color:var(--accent)}
 .tool.feat{border-color:var(--accent);box-shadow:0 0 22px rgba(34,211,238,.22)}
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
@@ -130,7 +131,7 @@ footer a{color:var(--muted)}
 <svg class="go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
 <a class="tool" href="https://tedock.netlify.app/?ref=portfolio" target="_blank" rel="noopener" data-umami-event="click-tedock">
 <img class="ico" src="tedock.png" alt="" width="56" height="56">
-<span><b>tedock <span class="ext">↗</span></b><small>A small side business selling data tools on the Apify marketplace. I plan it, set the pricing and quality rules, and direct AI agents to build, test and market the tools.</small><span class="pill g">2 tools launched Nov 2026</span></span>
+<span><b>tedock <span class="ext">↗</span></b><small>A small side business selling data tools on the Apify marketplace. I plan it, set the pricing and quality rules, and direct AI agents to build, test and market the tools.</small><span class="pills" id="tedock-live"><span class="pill g">Audio &amp; Podcast Transcription</span><span class="pill g">PDF to Markdown &amp; Text with OCR</span></span><span class="since">Started Nov 2026</span></span>
 <svg class="go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
 <p class="note">InboxOwner and the Billing Tracker come from problems I handled at work. Both were tested on sample data.</p>
 </section>
@@ -160,5 +161,6 @@ footer a{color:var(--muted)}
 </main>
 <footer class="sitefoot"><nav aria-label="More links"><a href="/#work" data-umami-event="foot-work">Work</a><a href="/about/" data-umami-event="foot-about">About</a><a href="https://tedock.netlify.app/?ref=portfolio-footer" data-umami-event="foot-tools">Tools ↗</a><a href="https://www.linkedin.com/in/tdbunn/" rel="noopener me" data-umami-event="foot-linkedin">LinkedIn</a><a href="https://github.com/Tiioc" rel="noopener me" data-umami-event="foot-github">GitHub</a><a href="https://x.com/tedock_tools" rel="noopener me" data-umami-event="foot-x">X</a></nav><p>Tyler · Seattle area</p></footer>
 <script src="sky.js"></script>
+<script src="tedock-live.js" defer></script>
 </body>
 </html>
