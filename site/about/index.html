@@ -84,6 +84,7 @@ footer a{color:var(--muted)}
 .menu a[aria-current="page"]{color:var(--text);border-color:var(--accent)}
 .status.sm{margin:0 0 12px 4px;font-size:.76rem}
 .bio{padding:16px 18px;margin:0 0 12px}
+.tlist{margin:0 0 10px;padding-left:1.2em;line-height:1.5}.tlist li{margin:4px 0}.tlist a{color:var(--accent)}
 .bio p{margin:0 0 10px}.bio p:last-child{margin:0}
 .back{display:inline-block;margin-top:6px;color:var(--muted);font-size:.86rem}
 /* Shared top menu + footer: same on tylerbunn.netlify.app and tedock.netlify.app */
@@ -127,8 +128,9 @@ footer a{color:var(--muted)}
 <section aria-labelledby="h-side">
 <h2 id="h-side">Side business</h2>
 <div class="card bio">
-<p><b>tedock</b> is a small side business I started in November 2026. It sells two data tools on the Apify marketplace: one turns documents into clean Markdown, the other turns audio and video into text.</p>
-<p>I plan the work, set the pricing and the quality rules, and direct AI agents that build, test and market the tools. It's brand new, and it's where I practice project planning, pricing and managing AI-run work. <a href="https://tedock.netlify.app/?ref=portfolio-about" data-umami-event="click-tedock-about">See tedock ↗</a></p>
+<p><b>tedock</b> is a small side business I started in November 2026. It sells small data tools on the Apify marketplace. Live now:</p>
+<ul class="tlist" id="tedock-tools"><li><a href="https://apify.com/tedock/transcribe-audio" target="_blank" rel="noopener">Audio &amp; Podcast Transcription</a>: Speech to Text, Video to Text</li><li><a href="https://apify.com/tedock/doc-to-markdown" target="_blank" rel="noopener">PDF to Markdown &amp; Text with OCR</a>: Word, PowerPoint, RAG Chunks</li></ul>
+<p>I plan the work, set the pricing and the quality rules, and direct AI agents that build, test and market the tools. It's where I practice project planning, pricing and managing AI-run work. <a href="https://tedock.netlify.app/?ref=portfolio-about" data-umami-event="click-tedock-about">See tedock ↗</a></p>
 </div>
 </section>
 
@@ -166,5 +168,6 @@ footer a{color:var(--muted)}
 </main>
 <footer class="sitefoot"><nav aria-label="More links"><a href="/#work" data-umami-event="foot-work">Work</a><a href="/about/" data-umami-event="foot-about">About</a><a href="https://tedock.netlify.app/?ref=portfolio-footer" data-umami-event="foot-tools">Tools ↗</a><a href="https://www.linkedin.com/in/tdbunn/" rel="noopener me" data-umami-event="foot-linkedin">LinkedIn</a><a href="https://github.com/Tiioc" rel="noopener me" data-umami-event="foot-github">GitHub</a><a href="https://x.com/tedock_tools" rel="noopener me" data-umami-event="foot-x">X</a></nav><p>Tyler · Seattle area</p></footer>
 <script src="../sky.js"></script>
+<script src="../tedock-live.js" defer></script>
 </body>
 </html>
