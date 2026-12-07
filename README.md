@@ -1,5 +1,13 @@
 # tylerbunn.netlify.app
 
+**My portfolio site, with working demos of an email triage queue and a Google Sheets billing tracker. For hiring managers looking at operations and coordinator candidates.**
+
+**Live: [tylerbunn.netlify.app](https://tylerbunn.netlify.app)**
+
+![Portfolio home page](docs/home-page.png)
+
+*Built by directing AI (Claude); I design, test and run it.*
+
 Source for my portfolio site: **[tylerbunn.netlify.app](https://tylerbunn.netlify.app)**
 
 Plain HTML and CSS, no framework, so it loads fast and is easy to keep up. Every project page has a working demo and a "see the code" page.
